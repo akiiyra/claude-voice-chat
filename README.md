@@ -1,4 +1,4 @@
-# Claude Voice Chat
+# Conversational Speech Engine (Voice + LLM)
 
 Talk to an AI companion with your voice. You speak, it hears you, and it talks back.
 
