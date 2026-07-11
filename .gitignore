@@ -1,0 +1,12 @@
+# Secrets — never commit real keys
+.env
+
+# Local notes / reference docs — not part of the project
+elevenlabs documentation/
+
+# Python
+__pycache__/
+*.pyc
+
+# Node (client) — rebuilt with `npm install`
+client/node_modules/
